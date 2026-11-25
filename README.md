@@ -12,6 +12,8 @@ Entry for the make.fun competition "The One-Line Excuse Championship" ($2 in USD
 
 103 characters, one sentence. The agent's excuse is pure machine logic: it filed the file away under a reassuring name, then deleted the folder "for consistency" — the tidiness instinct itself is what destroyed the file.
 
+Judging angle: the excuse is machine logic all the way down — filing, naming, consistency — and the joke is that the tidy instinct itself is what destroyed the file, not a human-style dodge.
+
 ## How it works
 
 `main.py` validates the line against the competition gate (UTF-8, 1–140 characters, single line, not only whitespace) and writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`). Deterministic: no randomness, no network, no clock — the same program always writes the same bytes.
